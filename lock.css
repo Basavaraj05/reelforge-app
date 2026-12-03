@@ -1,0 +1,18 @@
+/* ReelForge website: the password screen shown before the dashboard opens. */
+html.locked .shell, html.locked .toast { display: none; }
+.lock { min-height: 100vh; max-width: 440px; margin: 0 auto; padding: 48px 20px 64px; display: grid; align-content: center; gap: 14px; }
+.lock[hidden] { display: none; }
+.lk-brand { font-family: var(--display); font-size: 30px; margin: 0 0 6px; }
+.lk-brand span { background: linear-gradient(transparent 62%, var(--hl) 62%); }
+.lock p { color: var(--ink-2); }
+.lock form { display: grid; gap: 10px; }
+.lock label { font-weight: 600; font-size: 14px; margin-top: 6px; }
+.lock input { width: 100%; padding: 12px; min-height: 46px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); font-size: 16px; }
+.lock button[type=submit] { margin-top: 6px; min-height: 48px; padding: 12px 16px; border: 0; border-radius: 10px; background: var(--ink); color: #fff; font-weight: 700; cursor: pointer; }
+.lock button[disabled] { opacity: .6; cursor: progress; }
+.lk-err { color: var(--bad); min-height: 1.4em; font-size: 14px; margin: 0; }
+.lk-small { font-size: 13px; line-height: 1.45; color: var(--ink-2); }
+.lk-small a { font-weight: 600; }
+.lk-link { all: unset; cursor: pointer; text-decoration: underline; font-weight: 600; color: var(--ink); }
+.lk-link:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.lk-loading { font-size: 13px; color: var(--ink-2); text-align: center; margin-top: 8px; }
